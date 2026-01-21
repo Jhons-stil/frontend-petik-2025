@@ -1,0 +1,33 @@
+.profile {
+  background-color: #e0e0e0;
+  padding: 1rem;
+  border-radius: 5px;
+  margin-top: 12rem;
+  margin-bottom: 5rem;
+  width: 50%;
+  margin-left: 20rem;
+}
+
+.profile h1 {
+  text-align: center;
+}
+
+.profile ul {
+  text-align: center;
+  list-style: none;
+  padding-right: 2.5rem;
+}
+
+.profile ul li {
+  padding: 0.5rem 0;
+}
+
+@media (min-width: 768px) {
+  .profile {
+    height: 30vh;
+  }
+  .profile h1 {
+    margin-right: 2rem;
+    margin-bottom: 1rem;
+  }
+}
