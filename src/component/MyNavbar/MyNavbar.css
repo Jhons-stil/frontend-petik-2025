@@ -1,0 +1,14 @@
+.Nav {
+  background-color: rgb(29, 64, 117);
+}
+
+.Nav a {
+  text-decoration: none;
+  color: white;
+}
+
+.Active {
+  font-weight: bold;
+  text-decoration: underline;
+  color: white;
+}
