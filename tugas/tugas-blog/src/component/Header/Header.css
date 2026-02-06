@@ -1,0 +1,50 @@
+.head {
+  background-color: #295d91;
+  width: auto;
+  text-align: center;
+  border-radius: 5px;
+  color: white;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.head p {
+  padding: 0px 1rem 1rem;
+}
+
+.head h1 {
+  padding-top: 1rem;
+}
+
+.head img {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .head {
+    border-radius: 0;
+    height: 92vh;
+    /* margin-top: 4rem; */
+    background-image: url("public/images/bgcolor.png");
+  }
+  /* .head h1 {
+    padding-top: 6rem;
+  } */
+
+  .head p {
+    font-size: 25px;
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+    padding-top: 10rem;
+    width: 50%;
+  }
+
+  .head img {
+    width: 40%;
+    display: block;
+    margin-top: 1rem;
+    margin-right: 3rem;
+  }
+
+  .kata {
+    display: flex;
+  }
+}

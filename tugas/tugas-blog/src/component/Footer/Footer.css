@@ -1,0 +1,13 @@
+.footer {
+    background-color: #E2E3E5;
+    padding: 1rem;
+    margin-top: 1rem;
+    border-radius: 5px;
+}
+
+@media (min-width: 786px) {
+    .footer {
+        text-align: center;
+        border-radius: 0;
+    }
+}
