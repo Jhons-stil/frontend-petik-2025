@@ -1,0 +1,55 @@
+.error {
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: #005e8f;
+}
+
+.error h1 {
+  font-size: 150px;
+  margin-top: 10rem;
+}
+
+.error span {
+  font-weight: bold;
+}
+.error p {
+  margin-top: 2rem;
+  font-size: 30px;
+  font-weight: bold;
+}
+.error {
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+}
+
+.btn-error {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.btn-error a {
+  text-decoration: none;
+  background-color: #005e8f;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  margin: 1rem;
+}
+
+.btn-error button {
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  margin: 1rem;
+  background-color: #005e8f;
+  color: white;
+}

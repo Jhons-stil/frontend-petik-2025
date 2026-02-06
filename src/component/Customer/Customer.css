@@ -1,0 +1,39 @@
+.customer h1 {
+  color: #295d91;
+  text-align: center;
+}
+
+.customer ul {
+  list-style: none;
+  font-size: 20px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.customer ul li {
+  padding: 0.5rem 0;
+}
+
+.customer ul li i {
+  color: #295d91;
+  margin-left: 0;
+}
+
+@media (min-width: 786px) {
+  .customer h1 {
+    text-align: left;
+    margin-left: 2rem;
+    margin-bottom: 1.5rem;
+    margin-top: 3rem;
+    font-size: 50px;
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  }
+
+  .customer ul {
+    margin-left: 3rem;
+    font-size: 25px;
+  }
+
+  .customer ul li i {
+    margin-right: 1rem;
+  }
+}

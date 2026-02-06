@@ -1,0 +1,39 @@
+[
+  {
+    "gambar": "../images/images.jpeg",
+    "judul": "Pulang",
+    "pengarang": "Tere liye",
+    "penerbit": "Republika"
+  },
+  {
+    "gambar": "../images/alam.jpg",
+    "judul": "Konspirasi Alam Semesta",
+    "pengarang": "Fiersa Besari",
+    "penerbit": "Mediakita"
+  },
+  {
+    "gambar": "../images/Laskar_Pelangi.jpg",
+    "judul": "Laskar Pelangi",
+    "pengarang": "Andrea Hirata",
+    "penerbit": "Bentang Pustaka"
+  },
+  {
+    "gambar": "../images/bukuJS.jpeg",
+    "judul": "Semua Bisa Menjadi Programmer JavaScript & Node.js",
+    "pengarang": " Ir. Yuniar Supardi",
+    "penerbit": "Elex Media Komputindo"
+  },
+  {
+    "gambar": "../images/bukuReact.jpeg",
+    "judul": "Express React",
+    "pengarang": "Muhammad Azamuddin dan Hafid Mukhlasin",
+    "penerbit": "Kungfu Koding (publisher)"
+  },
+  {
+    "gambar": "../images/bukuExpress.jpg",
+    "judul": "Mastering Backend Development",
+    "pengarang": "Ryan David Williams",
+    "penerbit": "Amazon Digital Services LLC - Kdp"
+  }
+
+]

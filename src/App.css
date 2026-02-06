@@ -1,0 +1,57 @@
+ul {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.daftarBuku {
+  color: #295d91;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin-left: 2rem;
+}
+
+.cari {
+  text-align: center;
+}
+.cari input {
+  width: 225px;
+  height: 40px;
+  border-radius: 10px;
+  border: 2px solid #295d91;
+  padding-left: 1rem;
+}
+
+.buku small {
+  color: red;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+@media (min-width: 768px) {
+  * {
+    margin: 0;
+    padding: 0;
+  }
+  .hero1 {
+    display: flex;
+    margin: 2rem;
+  }
+
+  .buku {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .daftarBuku {
+    font-size: 50px;
+    margin: 3rem 2rem 2rem;
+  }
+
+  .cari input {
+    width: 500px;
+    margin-bottom: 2rem;
+    border: 3px solid #295d91;
+  }
+
+  .buku small {
+  color: red;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+}
