@@ -1,0 +1,46 @@
+import { Route, Routes } from "react-router-dom";
+import MyNavbar from "./components/MyNavbar/MyNavbar";
+import Sidebar from "./components/SideBar/Sidebar";
+import Kategori from "./components/Pages/Kategori/Kategori";
+import DashboardLayout from "./components/Pages/DashboardLayout/DashboardLayout";
+
+function App() {
+  return (
+    <>
+      <Routes>
+        <Route path="/" element={<h1>Hello World</h1>} />
+
+        <Route path="/dashboard" element={<DashboardLayout />}>
+          <Route element={<h1>Dashboard</h1>} />
+          {/** Pesanan */}
+          <Route path="/dashboard/pesanan" element={<h1>pesanan</h1>} />
+
+          {/** produk */}
+          <Route path="/dashboard/produk" element={<h1>Produk</h1>} />
+          <Route
+            path="/dashboard/produk/add"
+            element={<h1>Tambah Produk</h1>}
+          />
+          <Route path="/dashboard/produk/edit" element={<h1>Edit Produk</h1>} />
+
+          {/** Jenis Produk */}
+          <Route path="/dashboard/kategori" element={<Kategori />} />
+
+          {/** Pelanggan */}
+          <Route path="/dashboard/pelanggan" element={<h1>Pelanggan</h1>} />
+
+          {/** Kartu */}
+          <Route path="/dashboard/kartu" element={<h1>Kartu</h1>} />
+
+          {/** user */}
+          <Route path="/dashboard/users" element={<h1>users</h1>} />
+
+          {/** history */}
+          <Route path="/dashboard/history" element={<h1>history</h1>} />
+        </Route>
+      </Routes>
+    </>
+  );
+}
+
+export default App;
