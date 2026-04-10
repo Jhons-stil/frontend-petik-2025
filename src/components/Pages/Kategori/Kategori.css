@@ -1,0 +1,152 @@
+/* Kategori.css */
+
+/* Header Area */
+.kategori-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.kategori-header h3 {
+  color: #1a3a5c;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* Tombol Tambah Kategori (NavLink) */
+.kategori-header a {
+  background-color: #28a745;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.kategori-header a:hover {
+  background-color: #218838;
+  transform: translateY(-2px); /* Efek sedikit naik saat hover */
+}
+
+/* Table Container */
+.table-wrapper {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: "Inter", sans-serif;
+  border: none;
+}
+
+/* Header Tabel */
+thead th {
+  background-color: #1a3a5c;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 15px;
+  text-align: left;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  border: none; /* Menghilangkan garis vertikal di header */
+}
+
+/* Body Tabel */
+tbody td {
+  padding: 15px;
+  border-bottom: 1px solid #cecece; /* Hanya garis horizontal */
+  color: #444;
+  vertical-align: middle;
+}
+
+/* Menghilangkan garis bawah di baris terakhir */
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Styling Gambar Kategori */
+tbody td img {
+  width: 60px;
+  height: 45px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #eee;
+}
+
+/* Tombol Aksi di Tabel */
+tbody td button {
+  padding: 8px 14px;
+  margin-right: 8px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 12px;
+  transition: opacity 0.2s;
+}
+
+/* Tombol Edit */
+tbody td button:first-child {
+  background-color: #ffc107;
+  color: #000;
+}
+
+/* Tombol Delete */
+tbody td button:last-child {
+  background-color: #dc3545;
+  color: white;
+}
+
+tbody td button:hover {
+  opacity: 0.8;
+}
+
+/* --- PAGINATION STYLE --- */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 25px;
+  padding-bottom: 30px;
+}
+
+.btn-page {
+  border: 1px solid #dee2e6;
+  background-color: white;
+  color: #1a3a5c;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn-page:hover:not(:disabled) {
+  background-color: #f8f9fa;
+  border-color: #1a3a5c;
+}
+
+/* Tombol Halaman Aktif */
+.btn-page:disabled {
+  background-color: #1a3a5c;
+  color: white;
+  cursor: default;
+  border-color: #1a3a5c;
+}
+
+/* Menangani tombol prev/next yang benar-benar tidak bisa diklik */
+.btn-page:disabled:not([onClick]) {
+  opacity: 0.5;
+}
