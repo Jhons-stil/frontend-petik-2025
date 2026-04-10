@@ -1,0 +1,14 @@
+.form-grid select {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  background-color: #fff;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.form-grid select:focus {
+  border-color: #1a3a5c;
+}
