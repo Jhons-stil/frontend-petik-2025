@@ -1,0 +1,119 @@
+/* AddKategori.css */
+
+.users-page {
+  padding: 10px;
+  font-family: "Inter", sans-serif;
+}
+
+.users-header {
+  margin-bottom: 25px;
+}
+
+.users-header h3 {
+  color: #1a3a5c;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Card Wrapper untuk Form */
+.form-wrapper {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  max-width: 600px; /* Supaya form tidak terlalu lebar ke samping */
+}
+
+/* Layout Input */
+.form-grid {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-grid label {
+  font-weight: 600;
+  color: #1a3a5c;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.form-grid input[type="text"] {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-grid input[type="text"]:focus {
+  border-color: #1a3a5c;
+}
+
+/* Input File Styling */
+.form-grid input[type="file"] {
+  font-size: 14px;
+  color: #666;
+}
+
+/* Preview Gambar */
+.form-grid img {
+  margin-top: 15px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  object-fit: cover;
+}
+
+/* Tombol-tombol */
+.btn-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.btn-tambah,
+.btn-delete {
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+}
+
+/* Tombol Simpan (Biru) */
+.btn-tambah {
+  background-color: #1a3a5c;
+  color: white;
+}
+
+.btn-tambah:hover:not(:disabled) {
+  background-color: #254d75;
+  transform: translateY(-1px);
+}
+
+/* Tombol Batal (Abu-abu/Merah Soft) */
+.btn-delete {
+  background-color: #f1f3f5;
+  color: #495057;
+}
+
+.btn-delete:hover:not(:disabled) {
+  background-color: #e9ecef;
+}
+
+/* Tombol saat Loading */
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Error Message */
+.error {
+  font-size: 12px;
+  margin-top: 5px;
+  font-weight: 500;
+}
