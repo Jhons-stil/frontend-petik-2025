@@ -1,4 +1,6 @@
+
 import { GoogleLogin } from "@react-oauth/google";
+
 import axios from "axios";
 import { jwtDecode } from "jwt-decode";
 import React, { useEffect, useState } from "react";
@@ -45,6 +47,7 @@ const Login = () => {
     }
   }, []);
 
+
   const handleGoogleSuccess = async (credentialResponse) => {
     try {
       const decode = jwtDecode(credentialResponse.credential);
@@ -74,6 +77,7 @@ const Login = () => {
   const handleGoogleError = async () => {
     console.log("Login gloglo gagal");
   };
+
   return (
     <div className="login-page">
       <div className="login-card">
@@ -97,6 +101,8 @@ const Login = () => {
               onChange={(e) => setUsername(e.target.value)}
             />
           </div>
+
+
           <div className="login-filed">
             <label htmlFor="password">Password</label>
             <input
@@ -107,6 +113,7 @@ const Login = () => {
               onChange={(e) => setPassword(e.target.value)}
             />
           </div>
+
           <button type="submit" className="btn-login">
             Masuk
           </button>
@@ -117,7 +124,7 @@ const Login = () => {
             onSuccess={handleGoogleSuccess}
             onError={handleGoogleError}
           />
-        </form>
+
       </div>
     </div>
   );

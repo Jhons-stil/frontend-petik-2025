@@ -24,7 +24,7 @@ const History = () => {
   };
 
   const filteredData = history.filter((item) => {
-    return item.user.username?.toLowerCase().includes(search.toLowerCase());
+    return item.user?.username.toLowerCase().includes(search.toLowerCase());
   });
 
   const ITEM_PER_PAGE = 10;
