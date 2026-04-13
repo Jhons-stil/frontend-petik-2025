@@ -1,0 +1,329 @@
+/* NAVBAR */
+.navbar-landing-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background-color: #ffffff;
+  list-style: none;
+  margin: 25px auto;
+  width: 90%;
+  border-radius: 60px; /* Makin rounded */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 20px;
+  z-index: 1000;
+  font-family: "Nunito", sans-serif;
+}
+
+.navland-icon {
+  color: #1a3a5c;
+  font-weight: 800;
+  font-size: 1.5rem;
+  margin-right: 15px;
+  cursor: default;
+}
+
+.navland-button {
+  padding: 8px 20px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 30px;
+  font-weight: 700;
+  color: #444;
+  font-size: 1.05rem;
+}
+
+.navland-button:hover {
+  background-color: #1a3a5c;
+  color: white !important;
+  transform: translateY(-2px);
+}
+
+.navland-item-search {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.input-search {
+  width: 100%;
+  max-width: 350px;
+  padding: 10px 23px;
+  border-radius: 30px;
+  border: 2px solid #f0f0f0;
+  outline: none;
+  transition: 0.3s;
+  background-color: #f9f9f9;
+  font-family: "Nunito", sans-serif;
+  font-size: 1rem;
+}
+
+.input-search:focus {
+  border-color: #1a3a5c;
+  background-color: #fff;
+}
+
+.navland-item-name {
+  font-weight: 700;
+  margin-left: 20px;
+  color: #1a3a5c;
+}
+
+.profile-item-land {
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin: 0 20px;
+  transition: transform 0.2s ease;
+}
+
+.profile-item-land:hover {
+  transform: scale(1.2) rotate(-10deg);
+}
+
+.logout-land {
+  background-color: #1a3a5c;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 800;
+  font-family: "Nunito", sans-serif;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.logout-land:hover {
+  background-color: #122941;
+  box-shadow: 0 5px 15px #122941;
+}
+
+.nav-visible {
+  top: 20px;
+  transition: all 0.4s ease-in-out;
+}
+
+.nav-hidden {
+  top: -120px;
+  transition: all 0.4s ease-in-out;
+  opacity: 0;
+}
+
+/* CTA */
+
+.hero-land {
+  background-color: #1a3a5c;
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px;
+  margin: 20px auto;
+  width: 90%;
+  border-radius: 40px;
+  color: white;
+  font-family: "Nunito", sans-serif;
+}
+
+.hero-land h1 {
+  font-size: 4rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  letter-spacing: -1px;
+  line-height: 1.1;
+}
+
+.hero-land p {
+  font-size: 1.3rem;
+  font-weight: 400;
+  margin-bottom: 35px;
+  opacity: 0.9;
+}
+
+.hero-land button {
+  background-color: white;
+  color: #1a3a5c;
+  border: none;
+  padding: 15px 45px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: "Nunito", sans-serif;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.hero-land button:hover {
+  transform: scale(1.05);
+  background-color: #f0f0f0;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.btn-item {
+  border: none;
+  background: none;
+  font-family: "Nunito", sans-serif;
+  font-size: 1.1rem;
+  color: #1a3a5c;
+  cursor: pointer;
+  padding: 10px 20px;
+  transition: all 0.3s;
+  font-weight: 500;
+  border-radius: 40px;
+}
+
+.btn-item:hover {
+  text-decoration: underline;
+  text-underline-offset: 8px;
+  transform: scale(1.05);
+  color: #1a3a5c;
+}
+
+.btn-item:focus {
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 8px;
+  color: #1a3a5c;
+}
+
+/* BTN & GRID KATEGORI */
+
+.judul-kategori-land {
+  font-family: "Nunito", sans-serif;
+  text-align: center;
+  margin: 1rem;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 30px;
+  width: 90%;
+  margin: 50px auto;
+  font-family: "Nunito", sans-serif;
+}
+
+/* CARD */
+.grid-card {
+  background: #ffffff;
+  border-radius: 30px; /* Rounded besar biar senada */
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* Shadow halus */
+  border: 1px solid #f0f0f0;
+  transition: all 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.grid-card:hover {
+  transform: translateY(-10px); /* Melayang dikit */
+  box-shadow: 0 15px 40px rgba(26, 58, 92, 0.12);
+  border-color: #1a3a5c;
+}
+
+.grid-head {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 20px;
+  background-color: #f9f9f9;
+  margin-bottom: 15px;
+}
+
+.grid-head img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.5s ease;
+}
+
+.grid-card:hover .grid-head img {
+  transform: scale(1.1);
+}
+
+.grid-item h4 {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #333;
+  margin-bottom: 8px;
+
+  display: -webkit-box;
+
+  overflow: hidden;
+}
+
+.grid-item span {
+  font-size: 0.9rem;
+  color: #777;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.harga {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #1a3a5c;
+  margin-top: auto;
+}
+
+.judul-kategori-land {
+  width: 90%;
+  margin: 0 auto 20px;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #1a3a5c;
+  font-family: "Nunito", sans-serif;
+}
+
+.btn-wrapper-card {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  width: 100%;
+}
+
+.btn-keranjang {
+  padding: 10px;
+  border: 2px solid #1a3a5c;
+  background: transparent;
+  color: #1a3a5c;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: "Nunito", sans-serif;
+  transition: 0.3s;
+}
+
+.btn-keranjang:hover {
+  background: #f0f5fa;
+}
+
+.btn-beli {
+  flex: 2;
+  padding: 10px;
+  border: none;
+  background-color: #1a3a5c;
+  color: white;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: "Nunito", sans-serif;
+  transition: 0.3s;
+}
+
+.btn-beli:hover {
+  background-color: #2a5a8c;
+  box-shadow: 0 4px 12px rgba(26, 58, 92, 0.2);
+}
+
+.grid-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
