@@ -1,4 +1,3 @@
-
 import { GoogleLogin } from "@react-oauth/google";
 
 import axios from "axios";
@@ -46,7 +45,6 @@ const Login = () => {
       navigate("/dashboard", { replace: true });
     }
   }, []);
-
 
   const handleGoogleSuccess = async (credentialResponse) => {
     try {
@@ -102,7 +100,6 @@ const Login = () => {
             />
           </div>
 
-
           <div className="login-filed">
             <label htmlFor="password">Password</label>
             <input
@@ -124,7 +121,7 @@ const Login = () => {
             onSuccess={handleGoogleSuccess}
             onError={handleGoogleError}
           />
-
+        </form>
       </div>
     </div>
   );

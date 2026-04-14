@@ -1,6 +1,6 @@
 import { jwtDecode } from "jwt-decode";
 import React, { useEffect, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { NavLink, useNavigate } from "react-router-dom";
 import "./LandingPage.css";
 import axios from "axios";
 
@@ -35,9 +35,18 @@ const LandingPage = () => {
     navigate("/login");
   };
 
+  const handleBuy = (uuid) => {
+    return navigate(`/checkout/${uuid}`);
+  };
+
   const getUserLogin = () => {
     try {
       const token = localStorage.getItem("token");
+
+      if (!token) {
+        console.log("Akun belom pernah login, data tidak bisa ditampilkan");
+        return;
+      }
       const decoded = jwtDecode(token);
       setUsername(decoded.username);
       // console.log(decoded);
@@ -54,8 +63,14 @@ const LandingPage = () => {
 
   const getCategories = async () => {
     try {
+      const token = localStorage.getItem("token");
       const result = await axios.get(
         `${import.meta.env.VITE_API_URL}/jenis-produk`,
+        {
+          headers: {
+            Authorization: `Bearer ${token}`,
+          },
+        },
       );
       setKategori(result.data.data);
     } catch (error) {
@@ -65,7 +80,12 @@ const LandingPage = () => {
 
   const getProduk = async () => {
     try {
-      const result = await axios.get(`${import.meta.env.VITE_API_URL}/produk`);
+      const token = localStorage.getItem("token");
+      const result = await axios.get(`${import.meta.env.VITE_API_URL}/produk`, {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      });
       setProduk(result.data.data);
       console.log(result);
     } catch (error) {
@@ -151,7 +171,10 @@ const LandingPage = () => {
             </p>
             <div className="btn-wrapper-card">
               <button className="btn-keranjang">+ Keranjang</button>
-              <button className="btn-beli">Beli Sekarang</button>
+
+              <button className="btn-beli" onClick={handleBuy(item.uuid)}>
+                Beli Sekarang
+              </button>
             </div>
           </div>
         ))}

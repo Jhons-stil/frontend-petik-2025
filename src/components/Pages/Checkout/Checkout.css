@@ -1,0 +1,330 @@
+/* NAVBAR */
+.navbar-container-check {
+  padding: 15px 40px;
+  background-color: #ffffff;
+  list-style: none;
+  margin: 25px auto;
+  width: 90%;
+  border-radius: 60px; /* Makin rounded */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 20px;
+  z-index: 1000;
+  font-family: "Nunito", sans-serif;
+  display: flex;
+}
+
+.checkout-page {
+  font-family: "Nunito", sans-serif;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.navcheck-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Tombol Kembali */
+.btn-back {
+  background-color: transparent;
+  color: #1a3a5c;
+  border: 2px solid #1a3a5c;
+  padding: 8px 18px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: "Nunito", sans-serif;
+}
+
+.btn-back:hover {
+  background-color: #1a3a5c;
+  color: #ffffff;
+}
+
+/* Judul Checkout */
+.navcheck-item-title h4 {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #1a3a5c;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Layout Utama */
+.container-main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Stepper Styling */
+.stepper-container {
+  background: white;
+  padding: 30px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #ccc;
+  font-weight: 700;
+}
+
+.step.active {
+  color: #1a3a5c;
+}
+
+.circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.step.active .circle {
+  background: #1a3a5c;
+  color: white;
+}
+
+.line {
+  height: 3px;
+  background: #eee;
+  width: 150px;
+  margin: 0 15px;
+  margin-bottom: 25px;
+}
+
+.container-card {
+  display: flex;
+}
+
+.card-container {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 500px;
+  height: 30vh;
+  margin-right: 5rem;
+  font-family: "Nunito", sans-serif;
+}
+.card-container h3 {
+  color: #1a3a5c;
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.card-container {
+  display: block; /* Judul di atas */
+}
+
+.card-head {
+  float: left; /* Membuat gambar di kiri */
+  margin-right: 20px;
+}
+
+.card-head img {
+  width: 100px;
+  height: 100px;
+  border-radius: 20px;
+  object-fit: cover;
+  background-color: #f0f0f0;
+}
+
+.card-body {
+  overflow: hidden; /* Biar teks nggak nabrak float gambar */
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* Badge Kategori (Alat Tulis) */
+.card-body span:first-child {
+  color: #4a90e2;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Nama Produk (Buku Tulis) */
+.card-body p:nth-child(2) {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #333;
+}
+
+/* Harga */
+.card-body p {
+  margin: 0;
+  color: #1a3a5c;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+/* Stok */
+.card-body span:last-child {
+  color: #999;
+  font-size: 0.85rem;
+  margin-top: 5px;
+}
+
+/* Clearfix agar container tidak kempes karena float */
+.card-container::after {
+  display: table;
+  clear: both;
+}
+
+/* Container Utama Kanan */
+.container-pay {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  font-family: "Nunito", sans-serif;
+  width: 100%;
+  max-width: 450px;
+}
+
+/* Bagian Header Informasi */
+.pay-body-1 h3 {
+  color: #1a3a5c;
+  font-size: 1.2rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+/* Kotak Alert/Data Pembeli */
+.alert-pay {
+  background-color: #f0f7ff;
+  border: 1px solid #d0e4ff;
+  padding: 15px 20px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+.alert-pay p {
+  margin: 0;
+  font-weight: 800;
+  color: #333;
+}
+
+.alert-pay span {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* Control Jumlah Barang (Counter) */
+.pay-body-2 {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.pay-body-2 button {
+  width: 40px;
+  height: 40px;
+  border: none;
+  background-color: #f0f0f0;
+  color: #333;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pay-body-2 button:hover {
+  background-color: #e0e0e0;
+}
+
+.pay-body-2 p {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 800;
+  min-width: 20px;
+  text-align: center;
+}
+
+/* Detail Total Bayar */
+.total-pay {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.harga-satuan,
+.jumlah-barang,
+.total {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.total-pay p {
+  margin: 0;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* Garis Pembatas */
+.total-pay hr {
+  border: none;
+  border-top: 1px dashed #ccc;
+  margin: 15px 0;
+}
+
+/* Bagian Total Akhir */
+.total p {
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: #1a3a5c;
+}
+
+.total p:last-child {
+  color: #1a3a5c;
+  font-size: 1.3rem;
+}
+
+.btn-next button {
+  width: 100%;
+  margin-top: 1rem;
+  height: 10vh;
+  border: 2px solid #1a3a5c;
+  background-color: #1a3a5c;
+  color: white;
+  font-family: "Nunito", sans-serif;
+  font-weight: 800;
+  font-size: 20px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.btn-next:hover button {
+  background-color: white;
+  color: #1a3a5c;
+  transition: all 0.3s ease;
+  border: 2px solid #1a3a5c;
+}

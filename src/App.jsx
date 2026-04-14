@@ -17,6 +17,7 @@ import Dashboard from "./components/Pages/Dashboard/Dashboard";
 import AddUsers from "./components/Pages/Users/AddUsers";
 import Login from "./components/Pages/Login/Login";
 import LandingPage from "./components/Pages/LandingPage/LandingPage";
+import Checkout from "./components/Pages/Checkout/Checkout";
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
       <Routes>
         <Route path="/" element={<LandingPage />} />
         <Route path="/login" element={<Login />} />
+        <Route path="/checkout/:uuid" element={<Checkout />} />
 
         <Route path="/dashboard" element={<DashboardLayout />}>
           <Route index element={<Dashboard />} />
