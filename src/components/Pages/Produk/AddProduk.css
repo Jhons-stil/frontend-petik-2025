@@ -1,0 +1,115 @@
+/* AddProduk.css */
+
+.users-page {
+  padding: 10px;
+  font-family: "Inter", sans-serif;
+}
+
+.users-header {
+  margin-bottom: 25px;
+}
+
+.users-header h3 {
+  color: #1a3a5c;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Card Wrapper */
+.form-wrapper {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  max-width: 800px; /* Sedikit lebih lebar karena field lebih banyak */
+}
+
+/* Mengatur input agar bisa berjejer (Responsive Grid) */
+.form-container-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Membagi jadi 2 kolom */
+  gap: 20px;
+}
+
+.form-grid {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+/* Input yang butuh baris penuh (seperti Nama Produk & Gambar) */
+.full-width {
+  grid-column: span 2;
+}
+
+.form-grid label {
+  font-weight: 600;
+  color: #1a3a5c;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.form-grid input {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+  background-color: #fff;
+}
+
+.form-grid input:focus {
+  border-color: #1a3a5c;
+}
+
+/* Preview Gambar */
+.form-grid img {
+  margin-top: 15px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  object-fit: cover;
+}
+
+/* Tombol */
+.btn-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.btn-tambah,
+.btn-delete {
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+}
+
+.btn-tambah {
+  background-color: #1a3a5c;
+  color: white;
+}
+
+.btn-tambah:hover:not(:disabled) {
+  background-color: #254d75;
+}
+
+.btn-delete {
+  background-color: #f1f3f5;
+  color: #495057;
+}
+
+/* Responsive untuk HP */
+@media (max-width: 600px) {
+  .form-container-grid {
+    grid-template-columns: 1fr;
+  }
+  .full-width {
+    grid-column: span 1;
+  }
+}
